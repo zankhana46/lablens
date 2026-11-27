@@ -17,7 +17,7 @@ and measured with an evaluation harness (frozen golden sets, metrics, an LLM jud
 ![LabLens demo (sped up 3x): a molecule read, a dose-response plot analysed, a comparison, the About tab](docs/demo.gif)
 
 The web page running live on a Kaggle T4 (sped up 3x). It reads a molecule drawing, answers four questions about a
-dose-response plot, compares two molecules, and shows warnings when an answer is not usable. Full video: _link to be added_.
+dose-response plot, compares two molecules, and shows warnings when an answer is not usable. 
 
 | Molecule to SMILES | Dose-response plot |
 |---|---|

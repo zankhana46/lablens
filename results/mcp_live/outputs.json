@@ -1,0 +1,207 @@
+[
+  {
+    "tool": "image_to_smiles",
+    "args": {
+      "image_path": "blens-eval/eval_pack/data/images/ocsr/test/CHEMBL3485654.png"
+    },
+    "expected": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nc(C)c2)CC1",
+    "result": {
+      "smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+      "valid": true,
+      "canonical_smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+      "formula": "C17H21N3O4",
+      "raw": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+      "truncated": false,
+      "model": "task_a",
+      "caveat": "The model often returns a structure that is valid but not the exact molecule. Check it against a trusted source before relying on it; model_info lists the measured accuracy."
+    }
+  },
+  {
+    "tool": "image_to_smiles",
+    "args": {
+      "image_path": "k/data/images/ocsr_real/USPTO/US07314576-20080101-C00025.png"
+    },
+    "expected": "(third-party ground-truth label not stored; see data/README.md)",
+    "result": {
+      "smiles": "CCCCC[C@H]1C(=O)OC[C@H](C)C1=O",
+      "valid": true,
+      "canonical_smiles": "CCCCC[C@H]1C(=O)OC[C@H](C)C1=O",
+      "formula": "C11H18O3",
+      "raw": "CCCCC[C@H]1C(=O)OC[C@H](C)C1=O",
+      "truncated": false,
+      "model": "task_a",
+      "caveat": "The model often returns a structure that is valid but not the exact molecule. Check it against a trusted source before relying on it; model_info lists the measured accuracy."
+    }
+  },
+  {
+    "tool": "analyze_dose_response",
+    "args": {
+      "image_path": "eval/eval_pack/data/images/dose_response/test/test_00000.jpg",
+      "compound": "Compound A"
+    },
+    "expected": "{\"status\":\"ok\",\"compound\":\"Compound A\",\"ic50\":1.33e-08,\"unit\":\"M\"}",
+    "result": {
+      "compound": "Compound A",
+      "ic50": {
+        "valid": true,
+        "answer": {
+          "status": "ok",
+          "compound": "Compound A",
+          "ic50": 1.27e-06,
+          "unit": "M"
+        },
+        "error": null,
+        "raw": "{\"status\":\"ok\",\"compound\":\"Compound A\",\"ic50\":1.27e-06,\"unit\":\"M\"}",
+        "truncated": false,
+        "answers_the_asked_compound": true
+      },
+      "max_inhibition": {
+        "valid": true,
+        "answer": {
+          "status": "ok",
+          "compound": "Compound A",
+          "max_inhibition": 72.4
+        },
+        "error": null,
+        "raw": "{\"status\":\"ok\",\"compound\":\"Compound A\",\"max_inhibition\":72.4}",
+        "truncated": false,
+        "answers_the_asked_compound": true
+      },
+      "complete": {
+        "valid": true,
+        "answer": {
+          "status": "ok",
+          "compound": "Compound A",
+          "complete": true
+        },
+        "error": null,
+        "raw": "{\"status\":\"ok\",\"compound\":\"Compound A\",\"complete\":true}",
+        "truncated": false,
+        "answers_the_asked_compound": true
+      },
+      "most_potent": {
+        "valid": true,
+        "answer": {
+          "status": "ok",
+          "most_potent": "Compound A"
+        },
+        "error": null,
+        "raw": "{\"status\":\"ok\",\"most_potent\":\"Compound A\"}",
+        "truncated": false
+      },
+      "model": "task_b",
+      "caveat": "IC50 values are the least reliable answer and are best read as estimates; model_info lists the measured accuracy. Answers were only evaluated on synthetic plots."
+    }
+  },
+  {
+    "tool": "ask_figure",
+    "args": {
+      "image_path": "eval/eval_pack/data/images/dose_response/test/test_00487.jpg",
+      "question": "y how many times more potent is it? Answer in 2-4 sentences."
+    },
+    "expected": null,
+    "result": {
+      "answer": "Compound E is more potent than Compound A. Compound E is roughly 10 times more potent than Compound A.",
+      "truncated": false,
+      "model": "task_b",
+      "note": "This model was only evaluated on dose-response plots; answers about other figures are untested."
+    }
+  },
+  {
+    "tool": "compare_molecules",
+    "args": {
+      "image_path_a": "blens-eval/eval_pack/data/images/ocsr/test/CHEMBL3485654.png",
+      "image_path_b": "blens-eval/eval_pack/data/images/ocsr/test/CHEMBL3485654.png"
+    },
+    "expected": "same image twice",
+    "result": {
+      "a": {
+        "smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "valid": true,
+        "canonical_smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "formula": "C17H21N3O4",
+        "raw": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "truncated": false
+      },
+      "b": {
+        "smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "valid": true,
+        "canonical_smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "formula": "C17H21N3O4",
+        "raw": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "truncated": false
+      },
+      "same_molecule": true,
+      "tanimoto": 1.0,
+      "model": "task_a",
+      "caveat": "The model often returns a structure that is valid but not the exact molecule. Check it against a trusted source before relying on it; model_info lists the measured accuracy."
+    }
+  },
+  {
+    "tool": "compare_molecules",
+    "args": {
+      "image_path_a": "blens-eval/eval_pack/data/images/ocsr/test/CHEMBL3485654.png",
+      "image_path_b": "blens-eval/eval_pack/data/images/ocsr/test/CHEMBL1206759.jpg"
+    },
+    "expected": "two different molecules",
+    "result": {
+      "a": {
+        "smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "valid": true,
+        "canonical_smiles": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "formula": "C17H21N3O4",
+        "raw": "COc1ccccc1OC1(C(=O)O)CCN(c2cc(C)nn2C)C1",
+        "truncated": false
+      },
+      "b": {
+        "smiles": "O=C(N[C@@H]1C(=O)N2C(=O)[C@H](CSc3nc4ccccc4o3)[C@H]2C(=O)O)[C@H](NC(=O)NOC(F)CF)c1csc(N)n1",
+        "valid": false,
+        "canonical_smiles": null,
+        "formula": null,
+        "raw": "O=C(N[C@@H]1C(=O)N2C(=O)[C@H](CSc3nc4ccccc4o3)[C@H]2C(=O)O)[C@H](NC(=O)NOC(F)CF)c1csc(N)n1",
+        "truncated": false
+      },
+      "same_molecule": null,
+      "tanimoto": null,
+      "model": "task_a",
+      "caveat": "The model often returns a structure that is valid but not the exact molecule. Check it against a trusted source before relying on it; model_info lists the measured accuracy.",
+      "warning": "no comparison: the model's answer for image b is not a valid structure"
+    }
+  },
+  {
+    "tool": "model_info",
+    "args": {},
+    "expected": null,
+    "result": {
+      "base_model": {
+        "id": "Qwen/Qwen2.5-VL-3B-Instruct",
+        "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+        "served_as": "Qwen/Qwen2.5-VL-3B-Instruct"
+      },
+      "adapters": {
+        "task_a": {
+          "hub_repo": "zankhana4602/lablens-task-a",
+          "adapter_sha256": null
+        },
+        "task_b": {
+          "hub_repo": "zankhana4602/lablens-task-b",
+          "adapter_sha256": null
+        }
+      },
+      "server_reachable": true,
+      "measured": null,
+      "measured_note": "results/ was not found next to this server, so no measured accuracy is available",
+      "license": "Qwen RESEARCH LICENSE AGREEMENT: non-commercial research use only"
+    }
+  },
+  {
+    "tool": "image_to_smiles",
+    "args": {
+      "image_path": "/nonexistent/x.png"
+    },
+    "expected": "must fail cleanly",
+    "result": {
+      "tool_error": "no image file at '/nonexistent/x.png'"
+    }
+  }
+]

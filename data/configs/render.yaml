@@ -1,0 +1,16 @@
+# Style randomization for molecule images. Each range is [low, high]; each *_prob is 0-1.
+# Changing anything here changes the dataset, so bump the manifest when you do.
+seed: 42
+canvas_px: [384, 512]        # width and height drawn independently
+black_white_prob: 0.5        # else RDKit's colour palette
+bond_width: [1.0, 4.0]
+rotate_prob: 0.5             # else upright
+explicit_methyl_prob: 0.2    # draw CH3 labels
+polar_h_prob: 0.1            # draw H atoms explicitly on N/O
+font_scale: [0.45, 0.75]     # RDKit baseFontSize
+noise_prob: 0.3
+noise_sigma: [2.0, 8.0]      # gaussian, on a 0-255 scale
+blur_prob: 0.3
+blur_radius: [0.4, 1.0]
+jpeg_prob: 0.7               # else lossless PNG
+jpeg_quality: [30, 95]

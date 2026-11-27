@@ -1,0 +1,15 @@
+{
+  "task": "b",
+  "model": "task_b",
+  "dataset": "dose_response",
+  "items": 1200,
+  "workers": 8,
+  "wall_seconds": 559.3,
+  "items_per_second": 2.15,
+  "solo_latency_median_s": 1.81,
+  "loaded_latency_median_s": 3.74,
+  "loaded_latency_p95_s": 5.1,
+  "errors": 0,
+  "truncated": 0,
+  "vllm": "0.34.0"
+}

@@ -1,0 +1,23 @@
+{
+  "repo": "Keylab/OCSR-Benchmarks",
+  "revision": "2fdcdc59067acb36d84ddc82c1ace24c91d5ad71",
+  "license": "mixed - see original sources (no licence of its own)",
+  "use": "evaluation only; images are not redistributed",
+  "files": {
+    "USPTO": {
+      "sha256": "d367462f1ab2285f86c9c2548d488d5b18d67b2bb88df056381ebfa29ade91af",
+      "bytes": 20281040,
+      "original_source": "US Patent Office drawings via the OSRA project (Rajan et al. 2020; Xiong et al. 2023)"
+    },
+    "CLEF": {
+      "sha256": "db63c498060420d7f84d1c6aa5f4383b0d55252f3321798d80979e8a06f2f5a4",
+      "bytes": 3295643,
+      "original_source": "CLEF-IP 2012 test set (Rajan et al. 2020; Xiong et al. 2023)"
+    },
+    "JPO": {
+      "sha256": "e0cc00d663b485b0fecf6bd237e84e5b98342a4398950a61cb2212876091702b",
+      "bytes": 2860290,
+      "original_source": "Japanese Patent Office subset via OSRA / ChemInfty (Rajan et al. 2020; Xiong et al. 2023)"
+    }
+  }
+}

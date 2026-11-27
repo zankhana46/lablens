@@ -1,0 +1,38 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/*.gz
+data/images/
+data/raw/ocsr_real/*.parquet
+data/images/ocsr_real/
+# third-party labels: rebuilt with `make data-real` (byte-identical); `gate verify` then checks the manifest hash
+data/datasets/ocsr_real/test.jsonl
+.pytest_cache/
+.ruff_cache/
+
+# Regenerable from a fixed seed: see data/README.md ("Reproduce"). Manifests, val and test files stay tracked.
+data/raw/chembl_pages/
+data/processed/
+data/datasets/*/train.jsonl
+build/
+
+# per-item outputs are large and reproducible; metrics.json and run_meta.json stay committed
+results/*/per_item.jsonl
+results/*/predictions.jsonl
+results/logs/
+results/smoke_*/
+
+# adapters live on the Hugging Face Hub, never in git
+*.safetensors
+results/main_train_runs/
+results/pilot_train_runs/
+
+# local MCP trace logs
+traces/
+
+# macOS folder metadata
+.DS_Store
+
+# demo video is hosted outside git (docs/demo.gif is the committed preview)
+demo.mp4

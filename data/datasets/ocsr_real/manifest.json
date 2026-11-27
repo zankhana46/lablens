@@ -1,0 +1,46 @@
+{
+  "task": "image_to_smiles",
+  "use": "evaluation only; images are not redistributed",
+  "seed": 42,
+  "source_repo": "Keylab/OCSR-Benchmarks",
+  "source_revision": "2fdcdc59067acb36d84ddc82c1ace24c91d5ad71",
+  "source_files_sha256": {
+    "USPTO": "d367462f1ab2285f86c9c2548d488d5b18d67b2bb88df056381ebfa29ade91af",
+    "CLEF": "db63c498060420d7f84d1c6aa5f4383b0d55252f3321798d80979e8a06f2f5a4",
+    "JPO": "e0cc00d663b485b0fecf6bd237e84e5b98342a4398950a61cb2212876091702b"
+  },
+  "n": 945,
+  "n_in_scope": 732,
+  "per_subset": {
+    "USPTO": {
+      "rows_in_table": 5719,
+      "dropped": {
+        "unparseable_label": 86,
+        "contaminated": 31
+      },
+      "usable": 5602,
+      "selected": 250,
+      "selected_in_scope": 198
+    },
+    "CLEF": {
+      "rows_in_table": 992,
+      "dropped": {
+        "unparseable_label": 81,
+        "contaminated": 3
+      },
+      "usable": 908,
+      "selected": 250,
+      "selected_in_scope": 193
+    },
+    "JPO": {
+      "rows_in_table": 449,
+      "dropped": {
+        "contaminated": 4
+      },
+      "usable": 445,
+      "selected": 445,
+      "selected_in_scope": 341
+    }
+  },
+  "jsonl_sha256": "ad6dcd0d2543dd52da6a34635dfa158110568e0798a9601d7f553f694628d11c"
+}

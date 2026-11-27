@@ -1,0 +1,380 @@
+{"id": "ft_potency_ratio_000", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_000", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_001", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_001", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_002", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_002", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_003", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_003", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_004", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_004", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_005", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_005", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_006", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_006", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_007", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_007", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_008", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_008", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_009", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_009", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_010", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_010", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_011", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_011", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_012", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_012", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_013", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_013", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 5.0, "raw": "5"}
+{"id": "ft_potency_ratio_014", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_014", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_015", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_015", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_016", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_016", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_017", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_017", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 4.0, "raw": "4"}
+{"id": "ft_potency_ratio_018", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_018", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_019", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_019", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 100.0, "raw": "100"}
+{"id": "ft_potency_ratio_020", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_020", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_021", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_021", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 20.0, "raw": "20"}
+{"id": "ft_potency_ratio_022", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_022", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_023", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_023", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_024", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_024", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_025", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_025", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_026", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_026", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_027", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_027", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 5.0, "raw": "5"}
+{"id": "ft_potency_ratio_028", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_028", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_029", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_029", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_030", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_030", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_031", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_031", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_032", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_032", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_033", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_033", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_034", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_034", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 20.0, "raw": "20"}
+{"id": "ft_potency_ratio_035", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_035", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_036", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_036", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_037", "key": "more_potent", "p_yes": 0.0, "verdict": false}
+{"id": "ft_potency_ratio_037", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_038", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_038", "key": "ratio", "p_yes": 1.0, "verdict": true, "extracted": 10.0, "raw": "10"}
+{"id": "ft_potency_ratio_039", "key": "more_potent", "p_yes": 1.0, "verdict": true}
+{"id": "ft_potency_ratio_039", "key": "ratio", "p_yes": 0.0, "verdict": false, "extracted": 2.0, "raw": "2"}
+{"id": "ft_ranking_000", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_001", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_002", "key": "order", "p_yes": 0.999569, "verdict": true}
+{"id": "ft_ranking_003", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_004", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_005", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_006", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_007", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_008", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_009", "key": "order", "p_yes": 0.100879, "verdict": false}
+{"id": "ft_ranking_010", "key": "order", "p_yes": 0.0, "verdict": false}
+{"id": "ft_ranking_011", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_012", "key": "order", "p_yes": 6.4e-05, "verdict": false}
+{"id": "ft_ranking_013", "key": "order", "p_yes": 1.8e-05, "verdict": false}
+{"id": "ft_ranking_014", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_015", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_016", "key": "order", "p_yes": 7e-06, "verdict": false}
+{"id": "ft_ranking_017", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_018", "key": "order", "p_yes": 1e-06, "verdict": false}
+{"id": "ft_ranking_019", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_020", "key": "order", "p_yes": 0.021615, "verdict": false}
+{"id": "ft_ranking_021", "key": "order", "p_yes": 2e-06, "verdict": false}
+{"id": "ft_ranking_022", "key": "order", "p_yes": 0.946597, "verdict": true}
+{"id": "ft_ranking_023", "key": "order", "p_yes": 0.0, "verdict": false}
+{"id": "ft_ranking_024", "key": "order", "p_yes": 0.000755, "verdict": false}
+{"id": "ft_ranking_025", "key": "order", "p_yes": 0.0, "verdict": false}
+{"id": "ft_ranking_026", "key": "order", "p_yes": 3e-06, "verdict": false}
+{"id": "ft_ranking_027", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_028", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_029", "key": "order", "p_yes": 9e-05, "verdict": false}
+{"id": "ft_ranking_030", "key": "order", "p_yes": 0.0, "verdict": false}
+{"id": "ft_ranking_031", "key": "order", "p_yes": 6e-06, "verdict": false}
+{"id": "ft_ranking_032", "key": "order", "p_yes": 0.979668, "verdict": true}
+{"id": "ft_ranking_033", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_034", "key": "order", "p_yes": 3e-06, "verdict": false}
+{"id": "ft_ranking_035", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_036", "key": "order", "p_yes": 0.00141, "verdict": false}
+{"id": "ft_ranking_037", "key": "order", "p_yes": 0.0, "verdict": false}
+{"id": "ft_ranking_038", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_ranking_039", "key": "order", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_000", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_000", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_001", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_001", "key": "steepness", "p_yes": 0.033086, "verdict": false}
+{"id": "ft_curve_shape_002", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_002", "key": "steepness", "p_yes": 0.044681, "verdict": false}
+{"id": "ft_curve_shape_003", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 90.0, "raw": "90"}
+{"id": "ft_curve_shape_003", "key": "steepness", "p_yes": 0.245085, "verdict": false}
+{"id": "ft_curve_shape_004", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_004", "key": "steepness", "p_yes": 5e-06, "verdict": false}
+{"id": "ft_curve_shape_005", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_005", "key": "steepness", "p_yes": 0.029312, "verdict": false}
+{"id": "ft_curve_shape_006", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_006", "key": "steepness", "p_yes": 0.047426, "verdict": false}
+{"id": "ft_curve_shape_007", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 100.0, "raw": "100"}
+{"id": "ft_curve_shape_007", "key": "steepness", "p_yes": 0.063715, "verdict": false}
+{"id": "ft_curve_shape_008", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 100.0, "raw": "100"}
+{"id": "ft_curve_shape_008", "key": "steepness", "p_yes": 2.3e-05, "verdict": false}
+{"id": "ft_curve_shape_009", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 100.0, "raw": "100"}
+{"id": "ft_curve_shape_009", "key": "steepness", "p_yes": 0.013223, "verdict": false}
+{"id": "ft_curve_shape_010", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_010", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_011", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 90.0, "raw": "90"}
+{"id": "ft_curve_shape_011", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_012", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_012", "key": "steepness", "p_yes": 0.044681, "verdict": false}
+{"id": "ft_curve_shape_013", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_013", "key": "steepness", "p_yes": 0.035145, "verdict": false}
+{"id": "ft_curve_shape_014", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": null, "raw": "NONE"}
+{"id": "ft_curve_shape_014", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_015", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_015", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_016", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_016", "key": "steepness", "p_yes": 0.060087, "verdict": false}
+{"id": "ft_curve_shape_017", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 60.0, "raw": "60"}
+{"id": "ft_curve_shape_017", "key": "steepness", "p_yes": 4.4e-05, "verdict": false}
+{"id": "ft_curve_shape_018", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_018", "key": "steepness", "p_yes": 0.021615, "verdict": false}
+{"id": "ft_curve_shape_019", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_019", "key": "steepness", "p_yes": 0.056652, "verdict": false}
+{"id": "ft_curve_shape_020", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 100.0, "raw": "100"}
+{"id": "ft_curve_shape_020", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_021", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_021", "key": "steepness", "p_yes": 0.002051, "verdict": false}
+{"id": "ft_curve_shape_022", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_022", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_023", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_023", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_024", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_024", "key": "steepness", "p_yes": 0.053403, "verdict": false}
+{"id": "ft_curve_shape_025", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_025", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_026", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_026", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_027", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_027", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_028", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 90.0, "raw": "90"}
+{"id": "ft_curve_shape_028", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_029", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_029", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_030", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 90.0, "raw": "90"}
+{"id": "ft_curve_shape_030", "key": "steepness", "p_yes": 4.1e-05, "verdict": false}
+{"id": "ft_curve_shape_031", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_031", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_032", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 60.0, "raw": "60"}
+{"id": "ft_curve_shape_032", "key": "steepness", "p_yes": 0.039639, "verdict": false}
+{"id": "ft_curve_shape_033", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_033", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_034", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 90.0, "raw": "90"}
+{"id": "ft_curve_shape_034", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_035", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_035", "key": "steepness", "p_yes": 0.047426, "verdict": false}
+{"id": "ft_curve_shape_036", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_036", "key": "steepness", "p_yes": 1.0, "verdict": true}
+{"id": "ft_curve_shape_037", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 80.0, "raw": "80"}
+{"id": "ft_curve_shape_037", "key": "steepness", "p_yes": 0.132964, "verdict": false}
+{"id": "ft_curve_shape_038", "key": "top_plateau", "p_yes": 1.0, "verdict": true, "extracted": 70.0, "raw": "70"}
+{"id": "ft_curve_shape_038", "key": "steepness", "p_yes": 0.002323, "verdict": false}
+{"id": "ft_curve_shape_039", "key": "top_plateau", "p_yes": 0.0, "verdict": false, "extracted": 85.0, "raw": "85"}
+{"id": "ft_curve_shape_039", "key": "steepness", "p_yes": 0.001099, "verdict": false}
+{"id": "ft_completeness_000", "key": "verdict", "p_yes": 0.000278, "verdict": false}
+{"id": "ft_completeness_001", "key": "verdict", "p_yes": 0.705785, "verdict": true}
+{"id": "ft_completeness_001", "key": "missing_end", "p_yes": 5.5e-05, "verdict": false}
+{"id": "ft_completeness_002", "key": "verdict", "p_yes": 0.000458, "verdict": false}
+{"id": "ft_completeness_003", "key": "verdict", "p_yes": 0.014957, "verdict": false}
+{"id": "ft_completeness_003", "key": "missing_end", "p_yes": 0.016915, "verdict": false}
+{"id": "ft_completeness_004", "key": "verdict", "p_yes": 1.0, "verdict": true}
+{"id": "ft_completeness_005", "key": "verdict", "p_yes": 0.665411, "verdict": true}
+{"id": "ft_completeness_005", "key": "missing_end", "p_yes": 0.984094, "verdict": true}
+{"id": "ft_completeness_006", "key": "verdict", "p_yes": 0.000123, "verdict": false}
+{"id": "ft_completeness_007", "key": "verdict", "p_yes": 0.053403, "verdict": false}
+{"id": "ft_completeness_007", "key": "missing_end", "p_yes": 4e-06, "verdict": false}
+{"id": "ft_completeness_008", "key": "verdict", "p_yes": 4.1e-05, "verdict": false}
+{"id": "ft_completeness_009", "key": "verdict", "p_yes": 0.999971, "verdict": true}
+{"id": "ft_completeness_009", "key": "missing_end", "p_yes": 2.6e-05, "verdict": false}
+{"id": "ft_completeness_010", "key": "verdict", "p_yes": 4.4e-05, "verdict": false}
+{"id": "ft_completeness_011", "key": "verdict", "p_yes": 0.999245, "verdict": true}
+{"id": "ft_completeness_011", "key": "missing_end", "p_yes": 5.1e-05, "verdict": false}
+{"id": "ft_completeness_012", "key": "verdict", "p_yes": 0.002473, "verdict": false}
+{"id": "ft_completeness_013", "key": "verdict", "p_yes": 1.0, "verdict": true}
+{"id": "ft_completeness_013", "key": "missing_end", "p_yes": 1.0, "verdict": true}
+{"id": "ft_completeness_014", "key": "verdict", "p_yes": 0.112795, "verdict": false}
+{"id": "ft_completeness_015", "key": "verdict", "p_yes": 0.047426, "verdict": false}
+{"id": "ft_completeness_015", "key": "missing_end", "p_yes": 0.000169, "verdict": false}
+{"id": "ft_completeness_016", "key": "verdict", "p_yes": 0.00461, "verdict": false}
+{"id": "ft_completeness_017", "key": "verdict", "p_yes": 0.0, "verdict": false}
+{"id": "ft_completeness_017", "key": "missing_end", "p_yes": 1.3e-05, "verdict": false}
+{"id": "ft_completeness_018", "key": "verdict", "p_yes": 2e-05, "verdict": false}
+{"id": "ft_completeness_019", "key": "verdict", "p_yes": 0.99993, "verdict": true}
+{"id": "ft_completeness_019", "key": "missing_end", "p_yes": 0.999755, "verdict": true}
+{"id": "ft_completeness_020", "key": "verdict", "p_yes": 0.007577, "verdict": false}
+{"id": "ft_completeness_021", "key": "verdict", "p_yes": 0.00522, "verdict": false}
+{"id": "ft_completeness_021", "key": "missing_end", "p_yes": 0.422505, "verdict": false}
+{"id": "ft_completeness_022", "key": "verdict", "p_yes": 0.010328, "verdict": false}
+{"id": "ft_completeness_023", "key": "verdict", "p_yes": 0.99819, "verdict": true}
+{"id": "ft_completeness_023", "key": "missing_end", "p_yes": 0.99998, "verdict": true}
+{"id": "ft_completeness_024", "key": "verdict", "p_yes": 3.1e-05, "verdict": false}
+{"id": "ft_completeness_025", "key": "verdict", "p_yes": 1e-06, "verdict": false}
+{"id": "ft_completeness_025", "key": "missing_end", "p_yes": 0.000158, "verdict": false}
+{"id": "ft_completeness_026", "key": "verdict", "p_yes": 1.0, "verdict": true}
+{"id": "ft_completeness_027", "key": "verdict", "p_yes": 0.999989, "verdict": true}
+{"id": "ft_completeness_027", "key": "missing_end", "p_yes": 1.0, "verdict": true}
+{"id": "ft_completeness_028", "key": "verdict", "p_yes": 1.0, "verdict": true}
+{"id": "ft_completeness_029", "key": "verdict", "p_yes": 0.964855, "verdict": true}
+{"id": "ft_completeness_029", "key": "missing_end", "p_yes": 1.4e-05, "verdict": false}
+{"id": "ft_completeness_030", "key": "verdict", "p_yes": 0.002981, "verdict": false}
+{"id": "ft_completeness_031", "key": "verdict", "p_yes": 0.972415, "verdict": true}
+{"id": "ft_completeness_031", "key": "missing_end", "p_yes": 0.999915, "verdict": true}
+{"id": "ft_completeness_032", "key": "verdict", "p_yes": 0.033086, "verdict": false}
+{"id": "ft_completeness_033", "key": "verdict", "p_yes": 0.999994, "verdict": true}
+{"id": "ft_completeness_033", "key": "missing_end", "p_yes": 6e-06, "verdict": false}
+{"id": "ft_completeness_034", "key": "verdict", "p_yes": 0.009708, "verdict": false}
+{"id": "ft_completeness_035", "key": "verdict", "p_yes": 0.025957, "verdict": false}
+{"id": "ft_completeness_035", "key": "missing_end", "p_yes": 4.5e-05, "verdict": false}
+{"id": "ft_completeness_036", "key": "verdict", "p_yes": 3.2e-05, "verdict": false}
+{"id": "ft_completeness_037", "key": "verdict", "p_yes": 0.0, "verdict": false}
+{"id": "ft_completeness_037", "key": "missing_end", "p_yes": 2.6e-05, "verdict": false}
+{"id": "ft_completeness_038", "key": "verdict", "p_yes": 0.012432, "verdict": false}
+{"id": "ft_completeness_039", "key": "verdict", "p_yes": 0.998755, "verdict": true}
+{"id": "ft_completeness_039", "key": "missing_end", "p_yes": 0.000149, "verdict": false}
+{"id": "ft_summary_000", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_000", "key": "range", "p_yes": 0.003173, "verdict": false}
+{"id": "ft_summary_000", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_001", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_001", "key": "range", "p_yes": 0.075858, "verdict": false}
+{"id": "ft_summary_001", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_002", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_002", "key": "range", "p_yes": 0.011687, "verdict": false}
+{"id": "ft_summary_002", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_003", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_003", "key": "range", "p_yes": 0.422505, "verdict": false}
+{"id": "ft_summary_003", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_004", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_004", "key": "range", "p_yes": 0.245085, "verdict": false}
+{"id": "ft_summary_004", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_005", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_005", "key": "range", "p_yes": 0.125921, "verdict": false}
+{"id": "ft_summary_005", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_006", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_006", "key": "range", "p_yes": 0.085098, "verdict": false}
+{"id": "ft_summary_006", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_007", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_007", "key": "range", "p_yes": 0.422488, "verdict": false}
+{"id": "ft_summary_007", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_008", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_008", "key": "range", "p_yes": 0.002473, "verdict": false}
+{"id": "ft_summary_008", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_009", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_009", "key": "range", "p_yes": 0.021615, "verdict": false}
+{"id": "ft_summary_009", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_010", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_010", "key": "range", "p_yes": 0.000911, "verdict": false}
+{"id": "ft_summary_010", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_011", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_011", "key": "range", "p_yes": 0.011687, "verdict": false}
+{"id": "ft_summary_011", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_012", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_012", "key": "range", "p_yes": 0.00461, "verdict": false}
+{"id": "ft_summary_012", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_013", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_013", "key": "range", "p_yes": 0.348642, "verdict": false}
+{"id": "ft_summary_013", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_014", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_014", "key": "range", "p_yes": 0.024423, "verdict": false}
+{"id": "ft_summary_014", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_015", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_015", "key": "range", "p_yes": 0.156099, "verdict": false}
+{"id": "ft_summary_015", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_016", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_016", "key": "range", "p_yes": 0.125923, "verdict": false}
+{"id": "ft_summary_016", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_017", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_017", "key": "range", "p_yes": 0.362952, "verdict": false}
+{"id": "ft_summary_017", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_018", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_018", "key": "range", "p_yes": 0.056652, "verdict": false}
+{"id": "ft_summary_018", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_019", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_019", "key": "range", "p_yes": 0.212069, "verdict": false}
+{"id": "ft_summary_019", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_020", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_020", "key": "range", "p_yes": 0.798175, "verdict": true}
+{"id": "ft_summary_020", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_021", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_021", "key": "range", "p_yes": 0.334587, "verdict": false}
+{"id": "ft_summary_021", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_022", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_022", "key": "range", "p_yes": 0.546725, "verdict": true}
+{"id": "ft_summary_022", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_023", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_023", "key": "range", "p_yes": 0.191931, "verdict": false}
+{"id": "ft_summary_023", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_024", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_024", "key": "range", "p_yes": 0.997199, "verdict": true}
+{"id": "ft_summary_024", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_025", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_025", "key": "range", "p_yes": 8e-05, "verdict": false}
+{"id": "ft_summary_025", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_026", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_026", "key": "range", "p_yes": 0.001032, "verdict": false}
+{"id": "ft_summary_026", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_027", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_027", "key": "range", "p_yes": 0.022976, "verdict": false}
+{"id": "ft_summary_027", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_028", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_028", "key": "range", "p_yes": 0.031144, "verdict": false}
+{"id": "ft_summary_028", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_029", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_029", "key": "range", "p_yes": 0.887204, "verdict": true}
+{"id": "ft_summary_029", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_030", "key": "count", "p_yes": 0.999979, "verdict": true}
+{"id": "ft_summary_030", "key": "range", "p_yes": 0.007577, "verdict": false}
+{"id": "ft_summary_030", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_031", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_031", "key": "range", "p_yes": 0.233696, "verdict": false}
+{"id": "ft_summary_031", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_032", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_032", "key": "range", "p_yes": 0.307341, "verdict": false}
+{"id": "ft_summary_032", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_033", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_033", "key": "range", "p_yes": 0.014064, "verdict": false}
+{"id": "ft_summary_033", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_034", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_034", "key": "range", "p_yes": 0.001598, "verdict": false}
+{"id": "ft_summary_034", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_035", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_035", "key": "range", "p_yes": 0.00522, "verdict": false}
+{"id": "ft_summary_035", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_036", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_036", "key": "range", "p_yes": 0.002183, "verdict": false}
+{"id": "ft_summary_036", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_037", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_037", "key": "range", "p_yes": 0.009126, "verdict": false}
+{"id": "ft_summary_037", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_038", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_038", "key": "range", "p_yes": 0.012432, "verdict": false}
+{"id": "ft_summary_038", "key": "unit", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_039", "key": "count", "p_yes": 1.0, "verdict": true}
+{"id": "ft_summary_039", "key": "range", "p_yes": 0.00629, "verdict": false}
+{"id": "ft_summary_039", "key": "unit", "p_yes": 1.0, "verdict": true}

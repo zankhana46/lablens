@@ -1,0 +1,37 @@
+{
+  "run_name": "base_free_text",
+  "model_id": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "model_revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+  "dtype": "fp16",
+  "device": "cuda:0",
+  "attention": "sdpa",
+  "batch_size": 8,
+  "pixel_limits_tokens": {
+    "min": 64,
+    "max": 1024
+  },
+  "decoding": {
+    "do_sample": false,
+    "repetition_penalty": 1.0,
+    "max_new_tokens": 256
+  },
+  "prompt": "dataset `question` field, verbatim, no system prompt",
+  "dataset": {
+    "path": "/kaggle/input/datasets/<kaggle-user>/lablens-eval/eval_pack/data/datasets/free_text/test.jsonl",
+    "sha256": "a0c32c13456fcd4e61a2b0fab993cca7a487670f0d4fc7d8ea91b2b7bad5554e",
+    "items_requested": 200
+  },
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.24.1"
+  },
+  "health": {
+    "n": 200,
+    "empty": 0,
+    "truncated": 0,
+    "degenerate": 0,
+    "mean_new_tokens": 47.06
+  },
+  "seconds_this_session": 212.0
+}

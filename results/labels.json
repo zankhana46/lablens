@@ -1,0 +1,253 @@
+{
+  "labels": {
+    "ft_potency_ratio_003": {
+      "more_potent": "yes",
+      "ratio": "yes"
+    },
+    "ft_curve_shape_024": {
+      "top_plateau": "yes",
+      "steepness": "no"
+    },
+    "ft_potency_ratio_025": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_ranking_018": {
+      "order": "no"
+    },
+    "ft_summary_017": {
+      "count": "yes",
+      "range": "no",
+      "unit": "yes"
+    },
+    "ft_curve_shape_009": {
+      "steepness": "no",
+      "top_plateau": "yes"
+    },
+    "ft_potency_ratio_023": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_summary_008": {
+      "count": "yes",
+      "range": "no",
+      "unit": "yes"
+    },
+    "ft_potency_ratio_027": {
+      "more_potent": "yes",
+      "ratio": "yes"
+    },
+    "ft_completeness_001": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_ranking_004": {
+      "order": "yes"
+    },
+    "ft_completeness_015": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_curve_shape_019": {
+      "steepness": "no",
+      "top_plateau": "no"
+    },
+    "ft_ranking_016": {
+      "order": "no"
+    },
+    "ft_curve_shape_017": {
+      "top_plateau": "no",
+      "steepness": "no"
+    },
+    "ft_summary_018": {
+      "unit": "yes",
+      "count": "yes",
+      "range": "no"
+    },
+    "ft_summary_022": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_ranking_024": {
+      "order": "no"
+    },
+    "ft_completeness_007": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_summary_007": {
+      "count": "yes",
+      "range": "no",
+      "unit": "yes"
+    },
+    "ft_summary_004": {
+      "count": "yes",
+      "range": "no",
+      "unit": "yes"
+    },
+    "ft_ranking_009": {
+      "order": "no"
+    },
+    "ft_completeness_016": {
+      "verdict": "no"
+    },
+    "ft_potency_ratio_012": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_ranking_023": {
+      "order": "no"
+    },
+    "ft_potency_ratio_029": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_summary_020": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_summary_011": {
+      "count": "no",
+      "range": "no",
+      "unit": "yes"
+    },
+    "ft_completeness_026": {
+      "verdict": "yes"
+    },
+    "ft_curve_shape_027": {
+      "top_plateau": "no",
+      "steepness": "yes"
+    },
+    "ft_ranking_017": {
+      "order": "no"
+    },
+    "ft_curve_shape_004": {
+      "steepness": "no",
+      "top_plateau": "yes"
+    },
+    "ft_ranking_013": {
+      "order": "no"
+    },
+    "ft_completeness_036": {
+      "verdict": "no"
+    },
+    "ft_potency_ratio_016": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_completeness_031": {
+      "verdict": "yes",
+      "missing_end": "yes"
+    },
+    "ft_completeness_039": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_potency_ratio_017": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_curve_shape_029": {
+      "top_plateau": "yes",
+      "steepness": "yes"
+    },
+    "ft_curve_shape_016": {
+      "top_plateau": "no",
+      "steepness": "no"
+    }
+  },
+  "n_items": 40,
+  "n_facts": 77,
+  "n_labeled": 77,
+  "corrections": {
+    "note": "applied by Claude at the user's explicit request after the user reviewed each case; original in labels_original.json",
+    "changes": [
+      {
+        "id": "ft_summary_017",
+        "fact": "range",
+        "from": "yes",
+        "to": "no",
+        "reason": "stated 10^-2 to 10^2 uM; accepted lowest 0.00139-0.00555, highest 108-434"
+      },
+      {
+        "id": "ft_summary_008",
+        "fact": "range",
+        "from": "yes",
+        "to": "no",
+        "reason": "stated 10^-7 to 10^-4 M; both ends outside accepted ranges"
+      },
+      {
+        "id": "ft_summary_007",
+        "fact": "range",
+        "from": "yes",
+        "to": "no",
+        "reason": "stated 10^-3 to 10^2 uM; both ends outside accepted ranges"
+      },
+      {
+        "id": "ft_summary_004",
+        "fact": "range",
+        "from": "yes",
+        "to": "no",
+        "reason": "stated 10^-2 to 10^2 uM; highest 100 below accepted 155-620"
+      },
+      {
+        "id": "ft_summary_011",
+        "fact": "range",
+        "from": "yes",
+        "to": "no",
+        "reason": "stated 10^-10 to 10^-5 M; highest 1e-5 below accepted 1.47e-5-5.89e-5"
+      },
+      {
+        "id": "ft_summary_018",
+        "fact": "range",
+        "from": "yes",
+        "to": "no",
+        "reason": "stated 10^-4 M highest; accepted starts at 1.07e-4 (about 7% outside); user chose no"
+      },
+      {
+        "id": "ft_summary_011",
+        "fact": "count",
+        "from": "yes",
+        "to": "no",
+        "reason": "plot has 1 compound; answer says 10"
+      },
+      {
+        "id": "ft_potency_ratio_012",
+        "fact": "more_potent",
+        "from": "no",
+        "to": "yes",
+        "reason": "true winner CHEM-3452; answer names CHEM-3452"
+      },
+      {
+        "id": "ft_potency_ratio_025",
+        "fact": "ratio",
+        "from": "yes",
+        "to": "no",
+        "reason": "tighter tolerance (x2): stated 10x vs true 4.68x"
+      },
+      {
+        "id": "ft_potency_ratio_012",
+        "fact": "ratio",
+        "from": "yes",
+        "to": "no",
+        "reason": "tighter tolerance (x2): stated 10x vs true 3.97x"
+      },
+      {
+        "id": "ft_curve_shape_019",
+        "fact": "top_plateau",
+        "from": "yes",
+        "to": "no",
+        "reason": "tighter tolerance (+-5): stated 80% vs true 89.5%"
+      },
+      {
+        "id": "ft_curve_shape_016",
+        "fact": "top_plateau",
+        "from": "yes",
+        "to": "no",
+        "reason": "tighter tolerance (+-5): stated 80% vs true 89.0%"
+      }
+    ]
+  }
+}

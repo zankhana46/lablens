@@ -1,0 +1,17 @@
+{
+  "task": "a",
+  "model": "task_a",
+  "dataset": "ocsr",
+  "items": 1000,
+  "workers": 8,
+  "repetition_penalty": 1.0,
+  "temperature": 0,
+  "wall_seconds": 616.7,
+  "items_per_second": 1.62,
+  "solo_latency_median_s": 2.35,
+  "loaded_latency_median_s": 4.69,
+  "loaded_latency_p95_s": 7.6,
+  "errors": 0,
+  "truncated": 0,
+  "vllm": "0.34.0"
+}

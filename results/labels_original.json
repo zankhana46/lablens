@@ -1,0 +1,164 @@
+{
+  "labels": {
+    "ft_potency_ratio_003": {
+      "more_potent": "yes",
+      "ratio": "yes"
+    },
+    "ft_curve_shape_024": {
+      "top_plateau": "yes",
+      "steepness": "no"
+    },
+    "ft_potency_ratio_025": {
+      "more_potent": "yes",
+      "ratio": "yes"
+    },
+    "ft_ranking_018": {
+      "order": "no"
+    },
+    "ft_summary_017": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_curve_shape_009": {
+      "steepness": "no",
+      "top_plateau": "yes"
+    },
+    "ft_potency_ratio_023": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_summary_008": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_potency_ratio_027": {
+      "more_potent": "yes",
+      "ratio": "yes"
+    },
+    "ft_completeness_001": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_ranking_004": {
+      "order": "yes"
+    },
+    "ft_completeness_015": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_curve_shape_019": {
+      "steepness": "no",
+      "top_plateau": "yes"
+    },
+    "ft_ranking_016": {
+      "order": "no"
+    },
+    "ft_curve_shape_017": {
+      "top_plateau": "no",
+      "steepness": "no"
+    },
+    "ft_summary_018": {
+      "unit": "yes",
+      "count": "yes",
+      "range": "yes"
+    },
+    "ft_summary_022": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_ranking_024": {
+      "order": "no"
+    },
+    "ft_completeness_007": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_summary_007": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_summary_004": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_ranking_009": {
+      "order": "no"
+    },
+    "ft_completeness_016": {
+      "verdict": "no"
+    },
+    "ft_potency_ratio_012": {
+      "more_potent": "no",
+      "ratio": "yes"
+    },
+    "ft_ranking_023": {
+      "order": "no"
+    },
+    "ft_potency_ratio_029": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_summary_020": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_summary_011": {
+      "count": "yes",
+      "range": "yes",
+      "unit": "yes"
+    },
+    "ft_completeness_026": {
+      "verdict": "yes"
+    },
+    "ft_curve_shape_027": {
+      "top_plateau": "no",
+      "steepness": "yes"
+    },
+    "ft_ranking_017": {
+      "order": "no"
+    },
+    "ft_curve_shape_004": {
+      "steepness": "no",
+      "top_plateau": "yes"
+    },
+    "ft_ranking_013": {
+      "order": "no"
+    },
+    "ft_completeness_036": {
+      "verdict": "no"
+    },
+    "ft_potency_ratio_016": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_completeness_031": {
+      "verdict": "yes",
+      "missing_end": "yes"
+    },
+    "ft_completeness_039": {
+      "verdict": "yes",
+      "missing_end": "no"
+    },
+    "ft_potency_ratio_017": {
+      "more_potent": "yes",
+      "ratio": "no"
+    },
+    "ft_curve_shape_029": {
+      "top_plateau": "yes",
+      "steepness": "yes"
+    },
+    "ft_curve_shape_016": {
+      "top_plateau": "yes",
+      "steepness": "no"
+    }
+  },
+  "n_items": 40,
+  "n_facts": 77,
+  "n_labeled": 77
+}

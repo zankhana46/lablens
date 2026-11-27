@@ -1,0 +1,256 @@
+{
+  "overall": {
+    "n": 77,
+    "agreement": {
+      "estimate": 0.948051948051948,
+      "low": 0.8739071685752308,
+      "high": 0.9796152814963542
+    },
+    "kappa": 0.8956639566395663,
+    "kappa_ci": {
+      "low": 0.7904618982654453,
+      "high": 0.9740128248396895
+    },
+    "confusion": {
+      "human_yes_judge_yes": 39,
+      "human_yes_judge_no": 2,
+      "human_no_judge_yes": 2,
+      "human_no_judge_no": 34
+    },
+    "human_yes_rate": 0.5324675324675324,
+    "judge_yes_rate": 0.5324675324675324
+  },
+  "by_fact": {
+    "completeness.missing_end": {
+      "n": 5,
+      "agreement": {
+        "estimate": 1.0,
+        "low": 0.5655175352168251,
+        "high": 1.0
+      },
+      "kappa": 1.0,
+      "kappa_ci": {
+        "low": 1.0,
+        "high": 1.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 1,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 4
+      },
+      "human_yes_rate": 0.2,
+      "judge_yes_rate": 0.2
+    },
+    "completeness.verdict": {
+      "n": 8,
+      "agreement": {
+        "estimate": 0.75,
+        "low": 0.40927543031016883,
+        "high": 0.9285207872478909
+      },
+      "kappa": 0.5,
+      "kappa_ci": {
+        "low": 0.0,
+        "high": 1.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 4,
+        "human_yes_judge_no": 2,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 2
+      },
+      "human_yes_rate": 0.75,
+      "judge_yes_rate": 0.5
+    },
+    "curve_shape.steepness": {
+      "n": 8,
+      "agreement": {
+        "estimate": 1.0,
+        "low": 0.6755924351161198,
+        "high": 1.0
+      },
+      "kappa": 1.0,
+      "kappa_ci": {
+        "low": 1.0,
+        "high": 1.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 2,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 6
+      },
+      "human_yes_rate": 0.25,
+      "judge_yes_rate": 0.25
+    },
+    "curve_shape.top_plateau": {
+      "n": 8,
+      "agreement": {
+        "estimate": 1.0,
+        "low": 0.6755924351161198,
+        "high": 1.0
+      },
+      "kappa": 1.0,
+      "kappa_ci": {
+        "low": 1.0,
+        "high": 1.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 4,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 4
+      },
+      "human_yes_rate": 0.5,
+      "judge_yes_rate": 0.5
+    },
+    "potency_ratio.more_potent": {
+      "n": 8,
+      "agreement": {
+        "estimate": 1.0,
+        "low": 0.6755924351161198,
+        "high": 1.0
+      },
+      "kappa": null,
+      "kappa_ci": null,
+      "confusion": {
+        "human_yes_judge_yes": 8,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 0
+      },
+      "human_yes_rate": 1.0,
+      "judge_yes_rate": 1.0
+    },
+    "potency_ratio.ratio": {
+      "n": 8,
+      "agreement": {
+        "estimate": 1.0,
+        "low": 0.6755924351161198,
+        "high": 1.0
+      },
+      "kappa": 1.0,
+      "kappa_ci": {
+        "low": 1.0,
+        "high": 1.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 2,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 6
+      },
+      "human_yes_rate": 0.25,
+      "judge_yes_rate": 0.25
+    },
+    "ranking.order": {
+      "n": 8,
+      "agreement": {
+        "estimate": 0.875,
+        "low": 0.5291118177871464,
+        "high": 0.9775825085499433
+      },
+      "kappa": 0.6,
+      "kappa_ci": {
+        "low": 0.0,
+        "high": 1.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 1,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 1,
+        "human_no_judge_no": 6
+      },
+      "human_yes_rate": 0.125,
+      "judge_yes_rate": 0.25
+    },
+    "summary.count": {
+      "n": 8,
+      "agreement": {
+        "estimate": 0.875,
+        "low": 0.5291118177871464,
+        "high": 0.9775825085499433
+      },
+      "kappa": 0.0,
+      "kappa_ci": {
+        "low": 0.0,
+        "high": 0.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 7,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 1,
+        "human_no_judge_no": 0
+      },
+      "human_yes_rate": 0.875,
+      "judge_yes_rate": 1.0
+    },
+    "summary.range": {
+      "n": 8,
+      "agreement": {
+        "estimate": 1.0,
+        "low": 0.6755924351161198,
+        "high": 1.0
+      },
+      "kappa": 1.0,
+      "kappa_ci": {
+        "low": 1.0,
+        "high": 1.0
+      },
+      "confusion": {
+        "human_yes_judge_yes": 2,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 6
+      },
+      "human_yes_rate": 0.25,
+      "judge_yes_rate": 0.25
+    },
+    "summary.unit": {
+      "n": 8,
+      "agreement": {
+        "estimate": 1.0,
+        "low": 0.6755924351161198,
+        "high": 1.0
+      },
+      "kappa": null,
+      "kappa_ci": null,
+      "confusion": {
+        "human_yes_judge_yes": 8,
+        "human_yes_judge_no": 0,
+        "human_no_judge_yes": 0,
+        "human_no_judge_no": 0
+      },
+      "human_yes_rate": 1.0,
+      "judge_yes_rate": 1.0
+    }
+  },
+  "unsure_labels_excluded": 0,
+  "disagreements": [
+    {
+      "id": "ft_completeness_007",
+      "fact": "completeness.verdict",
+      "human": "yes",
+      "judge_p_yes": 0.053403
+    },
+    {
+      "id": "ft_completeness_015",
+      "fact": "completeness.verdict",
+      "human": "yes",
+      "judge_p_yes": 0.047426
+    },
+    {
+      "id": "ft_ranking_017",
+      "fact": "ranking.order",
+      "human": "no",
+      "judge_p_yes": 1.0
+    },
+    {
+      "id": "ft_summary_011",
+      "fact": "summary.count",
+      "human": "no",
+      "judge_p_yes": 1.0
+    }
+  ]
+}

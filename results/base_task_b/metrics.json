@@ -1,0 +1,726 @@
+{
+  "run_name": "base_task_b",
+  "dataset": {
+    "path": "data/datasets/dose_response/test.jsonl",
+    "sha256": "4deaba429353b510e46fd51e61cb0f985847945385c056c93e6be51fb3b99474",
+    "manifest_sha256": "4deaba429353b510e46fd51e61cb0f985847945385c056c93e6be51fb3b99474",
+    "matches_manifest": true
+  },
+  "coverage": {
+    "scored": 1200,
+    "dataset_size": 1200,
+    "partial": false
+  },
+  "task": "dose_response_qa",
+  "n": 1200,
+  "strict": {
+    "overall": {
+      "n": 1200,
+      "format_ok": {
+        "estimate": 0.395,
+        "low": 0.367718,
+        "high": 0.422952,
+        "n": 1200
+      },
+      "correct": {
+        "estimate": 0.260833,
+        "low": 0.236781,
+        "high": 0.286412,
+        "n": 1200
+      },
+      "correct_macro_by_type": 0.339096
+    },
+    "by_type": {
+      "complete": {
+        "n": 295,
+        "format_ok": {
+          "estimate": 0.684746,
+          "low": 0.62964,
+          "high": 0.735102,
+          "n": 295
+        },
+        "correct": {
+          "estimate": 0.518644,
+          "low": 0.461754,
+          "high": 0.575054,
+          "n": 295
+        }
+      },
+      "ic50": {
+        "n": 484,
+        "format_ok": {
+          "estimate": 0.136364,
+          "low": 0.10864,
+          "high": 0.169814,
+          "n": 484
+        },
+        "correct": {
+          "estimate": 0.03719,
+          "low": 0.023652,
+          "high": 0.058017,
+          "n": 484
+        }
+      },
+      "max_inhibition": {
+        "n": 294,
+        "format_ok": {
+          "estimate": 0.282313,
+          "low": 0.233924,
+          "high": 0.336317,
+          "n": 294
+        },
+        "correct": {
+          "estimate": 0.241497,
+          "low": 0.19611,
+          "high": 0.293551,
+          "n": 294
+        }
+      },
+      "most_potent": {
+        "n": 127,
+        "format_ok": {
+          "estimate": 0.968504,
+          "low": 0.921813,
+          "high": 0.987685,
+          "n": 127
+        },
+        "correct": {
+          "estimate": 0.559055,
+          "low": 0.47223,
+          "high": 0.642413,
+          "n": 127
+        }
+      }
+    },
+    "ic50_abstention": {
+      "n_readable": 445,
+      "n_unreadable": 39,
+      "over_abstention": {
+        "estimate": 0.065169,
+        "low": 0.045755,
+        "high": 0.092026,
+        "n": 445
+      },
+      "under_abstention": {
+        "estimate": 0.0,
+        "low": 0.0,
+        "high": 0.089667,
+        "n": 39
+      },
+      "log_error_mean": {
+        "estimate": 1.453229,
+        "low": 0.925454,
+        "high": 2.034775,
+        "n": 27
+      },
+      "log_error_median": 0.8041
+    },
+    "slices": {
+      "question_type": {
+        "complete": {
+          "n": 295,
+          "format_ok": {
+            "estimate": 0.684746,
+            "low": 0.62964,
+            "high": 0.735102,
+            "n": 295
+          },
+          "correct": {
+            "estimate": 0.518644,
+            "low": 0.461754,
+            "high": 0.575054,
+            "n": 295
+          },
+          "small_n": false
+        },
+        "ic50": {
+          "n": 484,
+          "format_ok": {
+            "estimate": 0.136364,
+            "low": 0.10864,
+            "high": 0.169814,
+            "n": 484
+          },
+          "correct": {
+            "estimate": 0.03719,
+            "low": 0.023652,
+            "high": 0.058017,
+            "n": 484
+          },
+          "small_n": false
+        },
+        "max_inhibition": {
+          "n": 294,
+          "format_ok": {
+            "estimate": 0.282313,
+            "low": 0.233924,
+            "high": 0.336317,
+            "n": 294
+          },
+          "correct": {
+            "estimate": 0.241497,
+            "low": 0.19611,
+            "high": 0.293551,
+            "n": 294
+          },
+          "small_n": false
+        },
+        "most_potent": {
+          "n": 127,
+          "format_ok": {
+            "estimate": 0.968504,
+            "low": 0.921813,
+            "high": 0.987685,
+            "n": 127
+          },
+          "correct": {
+            "estimate": 0.559055,
+            "low": 0.47223,
+            "high": 0.642413,
+            "n": 127
+          },
+          "small_n": false
+        }
+      },
+      "hard": {
+        "False": {
+          "n": 1034,
+          "format_ok": {
+            "estimate": 0.414894,
+            "low": 0.385231,
+            "high": 0.445186,
+            "n": 1034
+          },
+          "correct": {
+            "estimate": 0.26499,
+            "low": 0.238996,
+            "high": 0.292724,
+            "n": 1034
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 166,
+          "format_ok": {
+            "estimate": 0.271084,
+            "low": 0.209209,
+            "high": 0.343315,
+            "n": 166
+          },
+          "correct": {
+            "estimate": 0.23494,
+            "low": 0.176893,
+            "high": 0.304977,
+            "n": 166
+          },
+          "small_n": false
+        }
+      },
+      "n_compounds": {
+        "1": {
+          "n": 468,
+          "format_ok": {
+            "estimate": 0.237179,
+            "low": 0.20088,
+            "high": 0.277758,
+            "n": 468
+          },
+          "correct": {
+            "estimate": 0.181624,
+            "low": 0.149333,
+            "high": 0.219099,
+            "n": 468
+          },
+          "small_n": false
+        },
+        "2": {
+          "n": 416,
+          "format_ok": {
+            "estimate": 0.435096,
+            "low": 0.388264,
+            "high": 0.483116,
+            "n": 416
+          },
+          "correct": {
+            "estimate": 0.298077,
+            "low": 0.256132,
+            "high": 0.343717,
+            "n": 416
+          },
+          "small_n": false
+        },
+        "3": {
+          "n": 316,
+          "format_ok": {
+            "estimate": 0.575949,
+            "low": 0.520869,
+            "high": 0.629205,
+            "n": 316
+          },
+          "correct": {
+            "estimate": 0.329114,
+            "low": 0.279629,
+            "high": 0.382704,
+            "n": 316
+          },
+          "small_n": false
+        }
+      },
+      "unit": {
+        "M": {
+          "n": 384,
+          "format_ok": {
+            "estimate": 0.367188,
+            "low": 0.320511,
+            "high": 0.416495,
+            "n": 384
+          },
+          "correct": {
+            "estimate": 0.265625,
+            "low": 0.22393,
+            "high": 0.311963,
+            "n": 384
+          },
+          "small_n": false
+        },
+        "nM": {
+          "n": 388,
+          "format_ok": {
+            "estimate": 0.430412,
+            "low": 0.382065,
+            "high": 0.480124,
+            "n": 388
+          },
+          "correct": {
+            "estimate": 0.280928,
+            "low": 0.238522,
+            "high": 0.327629,
+            "n": 388
+          },
+          "small_n": false
+        },
+        "uM": {
+          "n": 428,
+          "format_ok": {
+            "estimate": 0.38785,
+            "low": 0.342881,
+            "high": 0.434815,
+            "n": 428
+          },
+          "correct": {
+            "estimate": 0.238318,
+            "low": 0.200394,
+            "high": 0.280897,
+            "n": 428
+          },
+          "small_n": false
+        }
+      },
+      "error_bars": {
+        "none": {
+          "n": 166,
+          "format_ok": {
+            "estimate": 0.39759,
+            "low": 0.326268,
+            "high": 0.473545,
+            "n": 166
+          },
+          "correct": {
+            "estimate": 0.246988,
+            "low": 0.1876,
+            "high": 0.317821,
+            "n": 166
+          },
+          "small_n": false
+        },
+        "sd": {
+          "n": 512,
+          "format_ok": {
+            "estimate": 0.357422,
+            "low": 0.317114,
+            "high": 0.399854,
+            "n": 512
+          },
+          "correct": {
+            "estimate": 0.244141,
+            "low": 0.208926,
+            "high": 0.283166,
+            "n": 512
+          },
+          "small_n": false
+        },
+        "sem": {
+          "n": 522,
+          "format_ok": {
+            "estimate": 0.431034,
+            "low": 0.389208,
+            "high": 0.473869,
+            "n": 522
+          },
+          "correct": {
+            "estimate": 0.281609,
+            "low": 0.244728,
+            "high": 0.321681,
+            "n": 522
+          },
+          "small_n": false
+        }
+      }
+    }
+  },
+  "lenient": {
+    "overall": {
+      "n": 1200,
+      "format_ok": {
+        "estimate": 0.969167,
+        "low": 0.95779,
+        "high": 0.977549,
+        "n": 1200
+      },
+      "correct": {
+        "estimate": 0.5075,
+        "low": 0.479235,
+        "high": 0.535717,
+        "n": 1200
+      },
+      "correct_macro_by_type": 0.577148
+    },
+    "by_type": {
+      "complete": {
+        "n": 295,
+        "format_ok": {
+          "estimate": 1.0,
+          "low": 0.987145,
+          "high": 1.0,
+          "n": 295
+        },
+        "correct": {
+          "estimate": 0.749153,
+          "low": 0.696696,
+          "high": 0.795203,
+          "n": 295
+        }
+      },
+      "ic50": {
+        "n": 484,
+        "format_ok": {
+          "estimate": 0.923554,
+          "low": 0.896405,
+          "high": 0.944032,
+          "n": 484
+        },
+        "correct": {
+          "estimate": 0.134298,
+          "low": 0.106783,
+          "high": 0.167571,
+          "n": 484
+        }
+      },
+      "max_inhibition": {
+        "n": 294,
+        "format_ok": {
+          "estimate": 1.0,
+          "low": 0.987102,
+          "high": 1.0,
+          "n": 294
+        },
+        "correct": {
+          "estimate": 0.85034,
+          "low": 0.805056,
+          "high": 0.886587,
+          "n": 294
+        }
+      },
+      "most_potent": {
+        "n": 127,
+        "format_ok": {
+          "estimate": 1.0,
+          "low": 0.97064,
+          "high": 1.0,
+          "n": 127
+        },
+        "correct": {
+          "estimate": 0.574803,
+          "low": 0.487869,
+          "high": 0.657345,
+          "n": 127
+        }
+      }
+    },
+    "ic50_abstention": {
+      "n_readable": 445,
+      "n_unreadable": 39,
+      "over_abstention": {
+        "estimate": 0.54382,
+        "low": 0.497365,
+        "high": 0.589525,
+        "n": 445
+      },
+      "under_abstention": {
+        "estimate": 0.025641,
+        "low": 0.004541,
+        "high": 0.13181,
+        "n": 39
+      },
+      "log_error_mean": {
+        "estimate": 1.493079,
+        "low": 1.272992,
+        "high": 1.696938,
+        "n": 167
+      },
+      "log_error_median": 1.066007
+    },
+    "slices": {
+      "question_type": {
+        "complete": {
+          "n": 295,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.987145,
+            "high": 1.0,
+            "n": 295
+          },
+          "correct": {
+            "estimate": 0.749153,
+            "low": 0.696696,
+            "high": 0.795203,
+            "n": 295
+          },
+          "small_n": false
+        },
+        "ic50": {
+          "n": 484,
+          "format_ok": {
+            "estimate": 0.923554,
+            "low": 0.896405,
+            "high": 0.944032,
+            "n": 484
+          },
+          "correct": {
+            "estimate": 0.134298,
+            "low": 0.106783,
+            "high": 0.167571,
+            "n": 484
+          },
+          "small_n": false
+        },
+        "max_inhibition": {
+          "n": 294,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.987102,
+            "high": 1.0,
+            "n": 294
+          },
+          "correct": {
+            "estimate": 0.85034,
+            "low": 0.805056,
+            "high": 0.886587,
+            "n": 294
+          },
+          "small_n": false
+        },
+        "most_potent": {
+          "n": 127,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.97064,
+            "high": 1.0,
+            "n": 127
+          },
+          "correct": {
+            "estimate": 0.574803,
+            "low": 0.487869,
+            "high": 0.657345,
+            "n": 127
+          },
+          "small_n": false
+        }
+      },
+      "hard": {
+        "False": {
+          "n": 1034,
+          "format_ok": {
+            "estimate": 0.971954,
+            "low": 0.960011,
+            "high": 0.980402,
+            "n": 1034
+          },
+          "correct": {
+            "estimate": 0.502901,
+            "low": 0.472472,
+            "high": 0.53331,
+            "n": 1034
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 166,
+          "format_ok": {
+            "estimate": 0.951807,
+            "low": 0.907796,
+            "high": 0.975381,
+            "n": 166
+          },
+          "correct": {
+            "estimate": 0.536145,
+            "low": 0.460323,
+            "high": 0.610331,
+            "n": 166
+          },
+          "small_n": false
+        }
+      },
+      "n_compounds": {
+        "1": {
+          "n": 468,
+          "format_ok": {
+            "estimate": 0.946581,
+            "low": 0.922332,
+            "high": 0.963558,
+            "n": 468
+          },
+          "correct": {
+            "estimate": 0.540598,
+            "low": 0.495301,
+            "high": 0.585235,
+            "n": 468
+          },
+          "small_n": false
+        },
+        "2": {
+          "n": 416,
+          "format_ok": {
+            "estimate": 0.990385,
+            "low": 0.975541,
+            "high": 0.996255,
+            "n": 416
+          },
+          "correct": {
+            "estimate": 0.519231,
+            "low": 0.471263,
+            "high": 0.566847,
+            "n": 416
+          },
+          "small_n": false
+        },
+        "3": {
+          "n": 316,
+          "format_ok": {
+            "estimate": 0.974684,
+            "low": 0.950848,
+            "high": 0.987117,
+            "n": 316
+          },
+          "correct": {
+            "estimate": 0.443038,
+            "low": 0.389278,
+            "high": 0.498166,
+            "n": 316
+          },
+          "small_n": false
+        }
+      },
+      "unit": {
+        "M": {
+          "n": 384,
+          "format_ok": {
+            "estimate": 0.997396,
+            "low": 0.985398,
+            "high": 0.99954,
+            "n": 384
+          },
+          "correct": {
+            "estimate": 0.526042,
+            "low": 0.476089,
+            "high": 0.575478,
+            "n": 384
+          },
+          "small_n": false
+        },
+        "nM": {
+          "n": 388,
+          "format_ok": {
+            "estimate": 0.979381,
+            "low": 0.959848,
+            "high": 0.989516,
+            "n": 388
+          },
+          "correct": {
+            "estimate": 0.520619,
+            "low": 0.470952,
+            "high": 0.569881,
+            "n": 388
+          },
+          "small_n": false
+        },
+        "uM": {
+          "n": 428,
+          "format_ok": {
+            "estimate": 0.934579,
+            "low": 0.907074,
+            "high": 0.954353,
+            "n": 428
+          },
+          "correct": {
+            "estimate": 0.478972,
+            "low": 0.432042,
+            "high": 0.526276,
+            "n": 428
+          },
+          "small_n": false
+        }
+      },
+      "error_bars": {
+        "none": {
+          "n": 166,
+          "format_ok": {
+            "estimate": 0.951807,
+            "low": 0.907796,
+            "high": 0.975381,
+            "n": 166
+          },
+          "correct": {
+            "estimate": 0.481928,
+            "low": 0.407188,
+            "high": 0.557485,
+            "n": 166
+          },
+          "small_n": false
+        },
+        "sd": {
+          "n": 512,
+          "format_ok": {
+            "estimate": 0.970703,
+            "low": 0.952229,
+            "high": 0.982167,
+            "n": 512
+          },
+          "correct": {
+            "estimate": 0.511719,
+            "low": 0.468495,
+            "high": 0.554768,
+            "n": 512
+          },
+          "small_n": false
+        },
+        "sem": {
+          "n": 522,
+          "format_ok": {
+            "estimate": 0.97318,
+            "low": 0.955489,
+            "high": 0.983958,
+            "n": 522
+          },
+          "correct": {
+            "estimate": 0.511494,
+            "low": 0.468686,
+            "high": 0.554135,
+            "n": 522
+          },
+          "small_n": false
+        }
+      }
+    }
+  }
+}

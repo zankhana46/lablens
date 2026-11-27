@@ -1,0 +1,30 @@
+{
+  "task": "dose_response_qa",
+  "seed": 42,
+  "generator_sha256": {
+    "dose_response_spec.py": "5f6146abc32823f66a96dd1a0236b7300ec8b3bd4e8756436751c7dca7e890e6",
+    "dose_response_truth.py": "d6be64fa1ca0f5e0dc8af3a331d717ea91f70687d7f5b9e062380fec95ee9812",
+    "dose_response_render.py": "3f5bce7fe58426fd594c627ff3e33b04a6a2f890ae81af7504952135731c41fd",
+    "generate_dose_response.py": "e752b0de6ee3701c1fba065d73182458c6e7d0a9c882003049f9aaaed54fb4bc"
+  },
+  "splits": {
+    "train": {
+      "n_examples": 16000,
+      "n_plots": 8000,
+      "jsonl_sha256": "216fc43449f712fdab6069c82b0fce872f3795f53aacef56ddffd3857fb900d4",
+      "images_sha256": "9986b91bf5b640c38e84a06ee1be4e92de513f8c113f3857f0a597c95b0509ec"
+    },
+    "val": {
+      "n_examples": 500,
+      "n_plots": 250,
+      "jsonl_sha256": "7aaccb4db3893ab67f63ee5ef89ab51e10834d6d98cc9d0833ea8195198347e2",
+      "images_sha256": "50757e677236596fc961b300eb4efaabb73026eafbe2f126a1a48e31dc09a3ad"
+    },
+    "test": {
+      "n_examples": 1200,
+      "n_plots": 600,
+      "jsonl_sha256": "4deaba429353b510e46fd51e61cb0f985847945385c056c93e6be51fb3b99474",
+      "images_sha256": "ae4196c3927bbbe94bc88ab63da95bee70fcc624bf9d97ed42b8b5a2ac643253"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "task": "free_text_qa",
+  "seed": 42,
+  "items": 200,
+  "items_by_type": {
+    "potency_ratio": 40,
+    "ranking": 40,
+    "curve_shape": 40,
+    "completeness": 40,
+    "summary": 40
+  },
+  "facts": 380,
+  "facts_by_key": {
+    "potency_ratio.more_potent": 40,
+    "potency_ratio.ratio": 40,
+    "ranking.order": 40,
+    "curve_shape.top_plateau": 40,
+    "curve_shape.steepness": 40,
+    "completeness.verdict": 40,
+    "completeness.missing_end": 20,
+    "summary.count": 40,
+    "summary.range": 40,
+    "summary.unit": 40
+  },
+  "source": "datasets/dose_response/test.jsonl",
+  "generator_sha256": "93e7ae2a78a18c9a1c87adfca0b82aa8650c933c9414be00cc7cf89365a62ed9"
+}

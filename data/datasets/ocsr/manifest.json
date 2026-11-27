@@ -1,0 +1,23 @@
+{
+  "task": "image_to_smiles",
+  "seed": 42,
+  "render_config_sha256": "4bed0799dd7c95694172ba5d1189cc4ba05129d95769d6c4e47718023143ccbb",
+  "chembl_release": "ChEMBL_37",
+  "splits": {
+    "train": {
+      "n": 30000,
+      "jsonl_sha256": "87915d305d94648c87902cd6953dfe3107518742f97d96c44050b66efbd762f7",
+      "images_sha256": "753828385cd1f9ae7f0e287ca62dbde82b0a8bc8f419964abd70fef82a165055"
+    },
+    "val": {
+      "n": 1000,
+      "jsonl_sha256": "b3a65a5e4b1257213d61f8082f426603b7a673705f13d4e4664bfd324c64eedb",
+      "images_sha256": "fded058de1d19186ece37f648852663d0721d88517cd41ad5130fb5db872fc03"
+    },
+    "test": {
+      "n": 1000,
+      "jsonl_sha256": "99723acd79bc5bf2a860bbf6d25375ce1c017c53a2df69069fadf137520e3ae9",
+      "images_sha256": "58725bc8a43f01f450663de32bf09be327042c71a918d9099cdbd12a28b38a8a"
+    }
+  }
+}

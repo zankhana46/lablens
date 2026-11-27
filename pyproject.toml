@@ -1,0 +1,50 @@
+[project]
+name = "lablens"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.4.6",
+    "pandas>=3.1.1",
+    "pillow>=13.0.0",
+    "pyarrow>=26.0.1",
+    "pydantic>=2.14.4",
+    "pyyaml>=6.0.3",
+    "rdkit==2026.9.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+frontend = [
+    "gradio>=6.32.0",
+]
+mcp = [
+    "fastmcp>=4.2.6",
+    "langfuse>=5.2.0",
+]
+model = [
+    "accelerate==1.16.0",
+    "bitsandbytes==0.50.2; sys_platform == 'linux'",  # 4-bit quantization; Linux (Kaggle) only
+    "peft==0.21.2",
+    "torch==2.15.0",
+    "torchvision==0.29.2",
+    "transformers==5.24.1",
+]
+
+[tool.uv]
+default-groups = ["dev", "mcp"]  # fastmcp is small and CPU-only, so CI installs it; the heavy `model` group stays opt-in
+
+[tool.pytest.ini_options]
+pythonpath = ["data", "eval", "train", "serve", "mcp_server", "frontend"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+src = ["data", "eval", "train", "serve", "mcp_server", "frontend", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]

@@ -1,0 +1,25 @@
+{
+  "run_name": "judge_base_free_text",
+  "judge_model": "microsoft/Phi-3.5-mini-instruct",
+  "judge_revision": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+  "dtype": "fp16",
+  "method": "next-token probability of Yes vs No, no generation",
+  "instructions_sha256": "e4cf0a8e4da82e62e5d66ee98abc439996e7c35d144ad8f007026c507f0ca2ca",
+  "dataset": {
+    "path": "/kaggle/input/datasets/<kaggle-user>/lablens-judge/test.jsonl",
+    "sha256": "3ebb95776ef0c77c7dafb58f2c7b4a8c466c0ac02908b40818f8b4281a8178d7"
+  },
+  "predictions_sha256": "40b93090a6f4773f70134351f1b35c41d400ecf8e7b934154e8c08a3d63ba19b",
+  "ids_file": null,
+  "versions": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "5.24.1"
+  },
+  "health": {
+    "n": 380,
+    "yes_rate": 0.6316,
+    "low_confidence": 21
+  },
+  "seconds_this_session": 70.1
+}

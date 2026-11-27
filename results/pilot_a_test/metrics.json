@@ -1,0 +1,786 @@
+{
+  "run_name": "pilot_a_test",
+  "dataset": {
+    "path": "data/datasets/ocsr/test.jsonl",
+    "sha256": "99723acd79bc5bf2a860bbf6d25375ce1c017c53a2df69069fadf137520e3ae9",
+    "manifest_sha256": "99723acd79bc5bf2a860bbf6d25375ce1c017c53a2df69069fadf137520e3ae9",
+    "matches_manifest": true
+  },
+  "coverage": {
+    "scored": 1000,
+    "dataset_size": 1000,
+    "partial": false
+  },
+  "task": "image_to_smiles",
+  "n": 1000,
+  "strict": {
+    "overall": {
+      "n": 1000,
+      "format_ok": {
+        "estimate": 1.0,
+        "low": 0.996173,
+        "high": 1.0,
+        "n": 1000
+      },
+      "valid": {
+        "estimate": 0.75,
+        "low": 0.72224,
+        "high": 0.775847,
+        "n": 1000
+      },
+      "exact": {
+        "estimate": 0.086,
+        "low": 0.070169,
+        "high": 0.105,
+        "n": 1000
+      },
+      "exact_no_stereo": {
+        "estimate": 0.093,
+        "low": 0.076524,
+        "high": 0.112591,
+        "n": 1000
+      },
+      "tanimoto": {
+        "estimate": 0.402052,
+        "low": 0.381105,
+        "high": 0.422211,
+        "n": 1000
+      }
+    },
+    "slices": {
+      "heavy_atoms": {
+        "16-25": {
+          "n": 384,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.990095,
+            "high": 1.0,
+            "n": 384
+          },
+          "valid": {
+            "estimate": 0.799479,
+            "low": 0.756555,
+            "high": 0.836471,
+            "n": 384
+          },
+          "exact": {
+            "estimate": 0.132812,
+            "low": 0.102479,
+            "high": 0.17042,
+            "n": 384
+          },
+          "exact_no_stereo": {
+            "estimate": 0.148438,
+            "low": 0.116365,
+            "high": 0.187474,
+            "n": 384
+          },
+          "tanimoto": {
+            "estimate": 0.455459,
+            "low": 0.421601,
+            "high": 0.488802,
+            "n": 384
+          },
+          "small_n": false
+        },
+        "26-35": {
+          "n": 486,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.992158,
+            "high": 1.0,
+            "n": 486
+          },
+          "valid": {
+            "estimate": 0.713992,
+            "low": 0.67226,
+            "high": 0.752367,
+            "n": 486
+          },
+          "exact": {
+            "estimate": 0.065844,
+            "low": 0.047023,
+            "high": 0.091473,
+            "n": 486
+          },
+          "exact_no_stereo": {
+            "estimate": 0.067901,
+            "low": 0.048755,
+            "high": 0.093825,
+            "n": 486
+          },
+          "tanimoto": {
+            "estimate": 0.380239,
+            "low": 0.353503,
+            "high": 0.408675,
+            "n": 486
+          },
+          "small_n": false
+        },
+        "36-40": {
+          "n": 112,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.966839,
+            "high": 1.0,
+            "n": 112
+          },
+          "valid": {
+            "estimate": 0.741071,
+            "low": 0.652908,
+            "high": 0.813246,
+            "n": 112
+          },
+          "exact": {
+            "estimate": 0.008929,
+            "low": 0.001578,
+            "high": 0.048848,
+            "n": 112
+          },
+          "exact_no_stereo": {
+            "estimate": 0.008929,
+            "low": 0.001578,
+            "high": 0.048848,
+            "n": 112
+          },
+          "tanimoto": {
+            "estimate": 0.325465,
+            "low": 0.28015,
+            "high": 0.371352,
+            "n": 112
+          },
+          "small_n": false
+        },
+        "<=15": {
+          "n": 18,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.824121,
+            "high": 1.0,
+            "n": 18
+          },
+          "valid": {
+            "estimate": 0.722222,
+            "low": 0.491273,
+            "high": 0.875002,
+            "n": 18
+          },
+          "exact": {
+            "estimate": 0.111111,
+            "low": 0.03102,
+            "high": 0.327998,
+            "n": 18
+          },
+          "exact_no_stereo": {
+            "estimate": 0.111111,
+            "low": 0.03102,
+            "high": 0.327998,
+            "n": 18
+          },
+          "tanimoto": {
+            "estimate": 0.328186,
+            "low": 0.199994,
+            "high": 0.478465,
+            "n": 18
+          },
+          "small_n": true
+        }
+      },
+      "black_white": {
+        "False": {
+          "n": 508,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.992495,
+            "high": 1.0,
+            "n": 508
+          },
+          "valid": {
+            "estimate": 0.761811,
+            "low": 0.722891,
+            "high": 0.796802,
+            "n": 508
+          },
+          "exact": {
+            "estimate": 0.074803,
+            "low": 0.054981,
+            "high": 0.101007,
+            "n": 508
+          },
+          "exact_no_stereo": {
+            "estimate": 0.084646,
+            "low": 0.063448,
+            "high": 0.112078,
+            "n": 508
+          },
+          "tanimoto": {
+            "estimate": 0.389904,
+            "low": 0.364155,
+            "high": 0.41567,
+            "n": 508
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 492,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.992253,
+            "high": 1.0,
+            "n": 492
+          },
+          "valid": {
+            "estimate": 0.737805,
+            "low": 0.697205,
+            "high": 0.77472,
+            "n": 492
+          },
+          "exact": {
+            "estimate": 0.097561,
+            "low": 0.074376,
+            "high": 0.126981,
+            "n": 492
+          },
+          "exact_no_stereo": {
+            "estimate": 0.101626,
+            "low": 0.077938,
+            "high": 0.131486,
+            "n": 492
+          },
+          "tanimoto": {
+            "estimate": 0.414594,
+            "low": 0.385736,
+            "high": 0.443791,
+            "n": 492
+          },
+          "small_n": false
+        }
+      },
+      "rotated": {
+        "False": {
+          "n": 499,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.99236,
+            "high": 1.0,
+            "n": 499
+          },
+          "valid": {
+            "estimate": 0.741483,
+            "low": 0.701326,
+            "high": 0.77795,
+            "n": 499
+          },
+          "exact": {
+            "estimate": 0.094188,
+            "low": 0.071571,
+            "high": 0.123006,
+            "n": 499
+          },
+          "exact_no_stereo": {
+            "estimate": 0.106212,
+            "low": 0.082123,
+            "high": 0.136318,
+            "n": 499
+          },
+          "tanimoto": {
+            "estimate": 0.395352,
+            "low": 0.367589,
+            "high": 0.423434,
+            "n": 499
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 501,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.992391,
+            "high": 1.0,
+            "n": 501
+          },
+          "valid": {
+            "estimate": 0.758483,
+            "low": 0.719129,
+            "high": 0.793903,
+            "n": 501
+          },
+          "exact": {
+            "estimate": 0.077844,
+            "low": 0.057465,
+            "high": 0.104648,
+            "n": 501
+          },
+          "exact_no_stereo": {
+            "estimate": 0.07984,
+            "low": 0.059179,
+            "high": 0.106896,
+            "n": 501
+          },
+          "tanimoto": {
+            "estimate": 0.408725,
+            "low": 0.380319,
+            "high": 0.437082,
+            "n": 501
+          },
+          "small_n": false
+        }
+      },
+      "jpeg": {
+        "False": {
+          "n": 274,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.986174,
+            "high": 1.0,
+            "n": 274
+          },
+          "valid": {
+            "estimate": 0.744526,
+            "low": 0.689752,
+            "high": 0.792538,
+            "n": 274
+          },
+          "exact": {
+            "estimate": 0.124088,
+            "low": 0.090173,
+            "high": 0.168397,
+            "n": 274
+          },
+          "exact_no_stereo": {
+            "estimate": 0.127737,
+            "low": 0.093299,
+            "high": 0.172469,
+            "n": 274
+          },
+          "tanimoto": {
+            "estimate": 0.427201,
+            "low": 0.387338,
+            "high": 0.46687,
+            "n": 274
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 726,
+          "format_ok": {
+            "estimate": 1.0,
+            "low": 0.994737,
+            "high": 1.0,
+            "n": 726
+          },
+          "valid": {
+            "estimate": 0.752066,
+            "low": 0.719384,
+            "high": 0.782095,
+            "n": 726
+          },
+          "exact": {
+            "estimate": 0.071625,
+            "low": 0.055037,
+            "high": 0.092724,
+            "n": 726
+          },
+          "exact_no_stereo": {
+            "estimate": 0.07989,
+            "low": 0.062307,
+            "high": 0.101895,
+            "n": 726
+          },
+          "tanimoto": {
+            "estimate": 0.39256,
+            "low": 0.370529,
+            "high": 0.415051,
+            "n": 726
+          },
+          "small_n": false
+        }
+      }
+    }
+  },
+  "lenient": {
+    "overall": {
+      "n": 1000,
+      "format_ok": {
+        "estimate": 0.75,
+        "low": 0.72224,
+        "high": 0.775847,
+        "n": 1000
+      },
+      "valid": {
+        "estimate": 0.75,
+        "low": 0.72224,
+        "high": 0.775847,
+        "n": 1000
+      },
+      "exact": {
+        "estimate": 0.086,
+        "low": 0.070169,
+        "high": 0.105,
+        "n": 1000
+      },
+      "exact_no_stereo": {
+        "estimate": 0.093,
+        "low": 0.076524,
+        "high": 0.112591,
+        "n": 1000
+      },
+      "tanimoto": {
+        "estimate": 0.402052,
+        "low": 0.381105,
+        "high": 0.422211,
+        "n": 1000
+      }
+    },
+    "slices": {
+      "heavy_atoms": {
+        "16-25": {
+          "n": 384,
+          "format_ok": {
+            "estimate": 0.799479,
+            "low": 0.756555,
+            "high": 0.836471,
+            "n": 384
+          },
+          "valid": {
+            "estimate": 0.799479,
+            "low": 0.756555,
+            "high": 0.836471,
+            "n": 384
+          },
+          "exact": {
+            "estimate": 0.132812,
+            "low": 0.102479,
+            "high": 0.17042,
+            "n": 384
+          },
+          "exact_no_stereo": {
+            "estimate": 0.148438,
+            "low": 0.116365,
+            "high": 0.187474,
+            "n": 384
+          },
+          "tanimoto": {
+            "estimate": 0.455459,
+            "low": 0.421601,
+            "high": 0.488802,
+            "n": 384
+          },
+          "small_n": false
+        },
+        "26-35": {
+          "n": 486,
+          "format_ok": {
+            "estimate": 0.713992,
+            "low": 0.67226,
+            "high": 0.752367,
+            "n": 486
+          },
+          "valid": {
+            "estimate": 0.713992,
+            "low": 0.67226,
+            "high": 0.752367,
+            "n": 486
+          },
+          "exact": {
+            "estimate": 0.065844,
+            "low": 0.047023,
+            "high": 0.091473,
+            "n": 486
+          },
+          "exact_no_stereo": {
+            "estimate": 0.067901,
+            "low": 0.048755,
+            "high": 0.093825,
+            "n": 486
+          },
+          "tanimoto": {
+            "estimate": 0.380239,
+            "low": 0.353503,
+            "high": 0.408675,
+            "n": 486
+          },
+          "small_n": false
+        },
+        "36-40": {
+          "n": 112,
+          "format_ok": {
+            "estimate": 0.741071,
+            "low": 0.652908,
+            "high": 0.813246,
+            "n": 112
+          },
+          "valid": {
+            "estimate": 0.741071,
+            "low": 0.652908,
+            "high": 0.813246,
+            "n": 112
+          },
+          "exact": {
+            "estimate": 0.008929,
+            "low": 0.001578,
+            "high": 0.048848,
+            "n": 112
+          },
+          "exact_no_stereo": {
+            "estimate": 0.008929,
+            "low": 0.001578,
+            "high": 0.048848,
+            "n": 112
+          },
+          "tanimoto": {
+            "estimate": 0.325465,
+            "low": 0.28015,
+            "high": 0.371352,
+            "n": 112
+          },
+          "small_n": false
+        },
+        "<=15": {
+          "n": 18,
+          "format_ok": {
+            "estimate": 0.722222,
+            "low": 0.491273,
+            "high": 0.875002,
+            "n": 18
+          },
+          "valid": {
+            "estimate": 0.722222,
+            "low": 0.491273,
+            "high": 0.875002,
+            "n": 18
+          },
+          "exact": {
+            "estimate": 0.111111,
+            "low": 0.03102,
+            "high": 0.327998,
+            "n": 18
+          },
+          "exact_no_stereo": {
+            "estimate": 0.111111,
+            "low": 0.03102,
+            "high": 0.327998,
+            "n": 18
+          },
+          "tanimoto": {
+            "estimate": 0.328186,
+            "low": 0.199994,
+            "high": 0.478465,
+            "n": 18
+          },
+          "small_n": true
+        }
+      },
+      "black_white": {
+        "False": {
+          "n": 508,
+          "format_ok": {
+            "estimate": 0.761811,
+            "low": 0.722891,
+            "high": 0.796802,
+            "n": 508
+          },
+          "valid": {
+            "estimate": 0.761811,
+            "low": 0.722891,
+            "high": 0.796802,
+            "n": 508
+          },
+          "exact": {
+            "estimate": 0.074803,
+            "low": 0.054981,
+            "high": 0.101007,
+            "n": 508
+          },
+          "exact_no_stereo": {
+            "estimate": 0.084646,
+            "low": 0.063448,
+            "high": 0.112078,
+            "n": 508
+          },
+          "tanimoto": {
+            "estimate": 0.389904,
+            "low": 0.364155,
+            "high": 0.41567,
+            "n": 508
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 492,
+          "format_ok": {
+            "estimate": 0.737805,
+            "low": 0.697205,
+            "high": 0.77472,
+            "n": 492
+          },
+          "valid": {
+            "estimate": 0.737805,
+            "low": 0.697205,
+            "high": 0.77472,
+            "n": 492
+          },
+          "exact": {
+            "estimate": 0.097561,
+            "low": 0.074376,
+            "high": 0.126981,
+            "n": 492
+          },
+          "exact_no_stereo": {
+            "estimate": 0.101626,
+            "low": 0.077938,
+            "high": 0.131486,
+            "n": 492
+          },
+          "tanimoto": {
+            "estimate": 0.414594,
+            "low": 0.385736,
+            "high": 0.443791,
+            "n": 492
+          },
+          "small_n": false
+        }
+      },
+      "rotated": {
+        "False": {
+          "n": 499,
+          "format_ok": {
+            "estimate": 0.741483,
+            "low": 0.701326,
+            "high": 0.77795,
+            "n": 499
+          },
+          "valid": {
+            "estimate": 0.741483,
+            "low": 0.701326,
+            "high": 0.77795,
+            "n": 499
+          },
+          "exact": {
+            "estimate": 0.094188,
+            "low": 0.071571,
+            "high": 0.123006,
+            "n": 499
+          },
+          "exact_no_stereo": {
+            "estimate": 0.106212,
+            "low": 0.082123,
+            "high": 0.136318,
+            "n": 499
+          },
+          "tanimoto": {
+            "estimate": 0.395352,
+            "low": 0.367589,
+            "high": 0.423434,
+            "n": 499
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 501,
+          "format_ok": {
+            "estimate": 0.758483,
+            "low": 0.719129,
+            "high": 0.793903,
+            "n": 501
+          },
+          "valid": {
+            "estimate": 0.758483,
+            "low": 0.719129,
+            "high": 0.793903,
+            "n": 501
+          },
+          "exact": {
+            "estimate": 0.077844,
+            "low": 0.057465,
+            "high": 0.104648,
+            "n": 501
+          },
+          "exact_no_stereo": {
+            "estimate": 0.07984,
+            "low": 0.059179,
+            "high": 0.106896,
+            "n": 501
+          },
+          "tanimoto": {
+            "estimate": 0.408725,
+            "low": 0.380319,
+            "high": 0.437082,
+            "n": 501
+          },
+          "small_n": false
+        }
+      },
+      "jpeg": {
+        "False": {
+          "n": 274,
+          "format_ok": {
+            "estimate": 0.744526,
+            "low": 0.689752,
+            "high": 0.792538,
+            "n": 274
+          },
+          "valid": {
+            "estimate": 0.744526,
+            "low": 0.689752,
+            "high": 0.792538,
+            "n": 274
+          },
+          "exact": {
+            "estimate": 0.124088,
+            "low": 0.090173,
+            "high": 0.168397,
+            "n": 274
+          },
+          "exact_no_stereo": {
+            "estimate": 0.127737,
+            "low": 0.093299,
+            "high": 0.172469,
+            "n": 274
+          },
+          "tanimoto": {
+            "estimate": 0.427201,
+            "low": 0.387338,
+            "high": 0.46687,
+            "n": 274
+          },
+          "small_n": false
+        },
+        "True": {
+          "n": 726,
+          "format_ok": {
+            "estimate": 0.752066,
+            "low": 0.719384,
+            "high": 0.782095,
+            "n": 726
+          },
+          "valid": {
+            "estimate": 0.752066,
+            "low": 0.719384,
+            "high": 0.782095,
+            "n": 726
+          },
+          "exact": {
+            "estimate": 0.071625,
+            "low": 0.055037,
+            "high": 0.092724,
+            "n": 726
+          },
+          "exact_no_stereo": {
+            "estimate": 0.07989,
+            "low": 0.062307,
+            "high": 0.101895,
+            "n": 726
+          },
+          "tanimoto": {
+            "estimate": 0.39256,
+            "low": 0.370529,
+            "high": 0.415051,
+            "n": 726
+          },
+          "small_n": false
+        }
+      }
+    }
+  }
+}
